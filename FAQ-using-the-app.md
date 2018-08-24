@@ -11,3 +11,10 @@ Go to the _Panel_ window and under _Printer Status_ you will see blue icons with
 ## How do I use OctoPod with multiple cameras?
 
 Install the [MultiCam plugin](https://plugins.octoprint.org/plugins/multicam/) in OctoPrint and configure the URL of the cameras in OctoPrint. OctoPod will be automatically updated and display the configured cameras. OctoPod can only render MJPEG so make sure that you are streaming using MJPEG.
+
+It is not recommended to connect more than 1 camera to the RPi that runs OctoPrint since that may affect OctoPrint's operation and your print. Instead plug your other cameras to other RPis or other computers (or just use an IP camera). I like using [motionEyeOS](https://github.com/ccrisan/motioneyeos/wiki).
+
+## How do I use PSU Control or TPLink Smartplug features?
+
+You need to install [PSU Control plugin](https://plugins.octoprint.org/plugins/psucontrol/) or [TPLink Smartplug plugin](https://plugins.octoprint.org/plugins/tplinksmartplug/) to enable this feature. Configure things in OctoPrint's admin console. OctoPod will automatically detect that the plugin is install and read its configuration. You can then turn things on and off from the app.
+
