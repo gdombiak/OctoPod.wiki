@@ -16,5 +16,5 @@ It is not recommended to connect more than 1 camera to the RPi that runs OctoPri
 
 ## How do I use PSU Control or TPLink Smartplug features?
 
-You need to install [PSU Control plugin](https://plugins.octoprint.org/plugins/psucontrol/) or [TPLink Smartplug plugin](https://plugins.octoprint.org/plugins/tplinksmartplug/) to enable these features. Configure things in OctoPrint's admin console. OctoPod will automatically detect that the plugin is install and read its configuration. Go to the main Panel and swipe the bottom panel. You should see new panels appearing as you install these plugins. You can then turn things on and off from the app. 
+You need to install [PSU Control plugin](https://plugins.octoprint.org/plugins/psucontrol/) or [TPLink Smartplug plugin](https://plugins.octoprint.org/plugins/tplinksmartplug/) to enable these features. Configure things in OctoPrint's admin console. OctoPod will automatically detect that the plugin is installed and read its configuration. Go to the main Panel and swipe the bottom panel. You should see new panels appearing as you install these plugins. You can then turn things on and off from the app. 
 
