@@ -74,13 +74,39 @@ If you are using the OpenVPN server in the ASUS router with Merlin firmware, log
 <TODO: Insert instructions on exporting from RPi hosted OpenVPN server>
 
 # Install the OpenVPN Client
-Apple iOS has the core VPN capability built in, but to configure the OpenVPN profile the easiest and most reliable method is to install the **OpenVPN Connect** app from the App Store. Search for this app in the App Store and install it. Once installed, we need to give it the client configuration that we exported previously. The OpenVPN client gives two options for this. I strongly discourage using the approach that sends the client configuration over email. Using that approach you are potentially providing everything a hacker needs to get access to your VPN over email, which is a very insecure method of communication. The approach I recommend is to use iTunes Sync.
+Apple iOS has the core VPN capability built in, but to configure the OpenVPN profile the easiest and most reliable method is to install the **OpenVPN Connect** app from the App Store. Search for this app in the App Store and install it. 
 
-To use iTunes Sync, connect your iOS device to your computer. If you haven't set up iTunes, or iTunes Sync before, follow [https://support.apple.com/en-us/HT201253](Apple's instructions) for that. Connect your iOS device to your computer's USB port, and launch iTunes. Go into iTunes Sync, select your device, and navigate to OpenVPN under the _Apps_ tab. Drag and drop the client configuration file we exported (see above) into the file sharing window here.
+[[images/iOS-OpenVPN-Connect-App.png]]
 
-Disconnect your iOS device and launch OpenVPN. Click the "+" icon and select the client profile. Any time you want to connect to the VPN, launch OpenVPN and click the slider next to the profile name. If all goes well, you should see it connect, and then Octopod or any other software on your iOS device can access computers on your home network.
+Once installed, we need to give it the client configuration that we exported previously. Note, there are multiple options for this in the OpenVPN client. I **strongly** discourage using the approach that sends the client configuration over email. Using that approach you are potentially providing everything a hacker needs to get access to your VPN over email, which is a very insecure method of communication. The approach I recommend is to use iTunes Sync.
 
-<TODO: Add pictures of iOS configuration>
+If you haven't set up iTunes, or iTunes Sync before, follow [https://support.apple.com/en-us/HT201253](Apple's instructions) for that. Assuming you've installed _OpenVPN Connect_, connect your iOS device to your computer's USB port and launch iTunes. Press the button for your device, as shown in the screenshot.
+
+[[images/iTunes-Select-Device.jpg]]
+
+Navigate to OpenVPN under the _Apps_ tab. Drag and drop the client configuration file we exported (see above) into the file sharing window here.
+
+[[images/iTunes-Add-Profile.png]]
+
+Disconnect your iOS device and launch OpenVPN. You should see a screen similar to the one below. Select the "OVPN Profile" option.
+
+[[images/iOS-OVPN-Profile.png]]
+
+You will now get a screen where you can select the profile to import. Click the _Add_ button next to the profile.
+
+[[images/iOS-Choose-Profile-Import.png]]
+
+After import, you should see the screen below. Enter your username. If you want to be prompted for your password each time you connect, go ahead click _Add_. Otherwise, check the _Save Password" box and enter your password before clicking _Add_.
+
+[[images/iOS-After-Import.png]]
+
+If the device gives you a prompt like the one showed below, click "Allow".
+
+[[images/iOS-Add-VPN-Prompt.png]]
+
+That's it! You should now see a screen with a slider you can click to connect to the VPN. Note that if you set all this up while on your home network, you will likely need to disconnect from that (i.e. disable WiFi, or leave the area) before you can connect successfully. In my case, I just disabled WiFi and connected over the cellular network to test it all out.
+
+[[images/iOS-Ready-For-Connect.png]]
 
 # Potential Issues
 
