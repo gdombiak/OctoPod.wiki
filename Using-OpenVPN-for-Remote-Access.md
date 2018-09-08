@@ -30,7 +30,7 @@ Some routers provide the ability to run a VPN server built right into the router
 
 In my case, I have an ASUS router that is compatible with the 3rd-party [Merlin firmware](https://asuswrt.lostrealm.ca/). This turned out to be really lucky, because this firmware has support for OpenVPN built right in. Running the VPN on your router simplifies things, because you typically do not need to go through some of the steps required to configure your network (the router does this automatically).
 
-To configure the VPN on the Merlin firmware, first log into the router. Next, look for the menu item labelled "VPN" on the left hand side of the router's main web page (under Advanced Settings). Click this. On my router this loads a page with 4 tabs at the top: "VPN Status", "VPN Server", "VPN Client", and "TOR". Click on "VPN Server". This should load a web page with the VPN Server configuration settings:
+To configure the VPN on the Merlin firmware, first log into the router. Next, look for the menu item labelled "VPN" on the left hand side of the router's main web page (under Advanced Settings). Click this. On my router this loads a page with 4 tabs at the top: "VPN Status", "VPN Server", "VPN Client", and "TOR". Click on "VPN Server". Make sure "OpenVPN" is selected in the upper right hand area of the page. This should load a web page with the VPN Server configuration settings:
 
 [[images/Enabling-Open-VPN-Server-ASUS-Merlin.png]]
 
