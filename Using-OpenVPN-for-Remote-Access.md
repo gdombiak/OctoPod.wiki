@@ -32,11 +32,11 @@ In my case, I have an ASUS router that is compatible with the 3rd-party [Merlin 
 
 To configure the VPN on the Merlin firmware, first log into the router. Next, look for the menu item labelled "VPN" on the left hand side of the router's main web page (under Advanced Settings). Click this. On my router this loads a page with 4 tabs at the top: "VPN Status", "VPN Server", "VPN Client", and "TOR". Click on "VPN Server". This should load a web page with the VPN Server configuration settings:
 
-<TODO: Insert Image>
+[[images/Enabling-Open-VPN-Server-ASUS-Merlin.png]]
 
 Click the "Off" slider next to "Enable OpenVPN Server". You will be presented with the following:
 
-<TODO: Insert Image>
+[[images/Open-VPN-Server-ASUS-Merlin.png]]
 
 The settings shown here should be fine in most cases. If you want more control over the server configuration, for example the port on which the server will listen, you can select _Advanced Settings_ in the _VPN Details_ drop down to access additional configuration options.
 
