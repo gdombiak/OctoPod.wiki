@@ -5,6 +5,7 @@
 * Warm up/Cool down multiple printers' bed
 * Warm up/Cool down multiple printers' extruders
 * Pause/Resume/Cancel/Restart running print job
+* Get remaining print time
 
 ### How does it work?
 
@@ -18,11 +19,9 @@ If you installed OctoPod for the first time (release 2.1 or newer) then as you a
 
 Note that suggesting for setting bed and extruders temperatures are not created automatically. This is because OctoPod does not know the temperatures that you usually use. Once you set the temperature from the app from the Panel window then a Siri suggestion will be created.
 
-### I had the app installed and just updated to 2.1 or newer, how do I use this?
+### App installed was older than 2.1 and I just updated, how do I use this?
 
-Siri suggestions will not be present by default for existing printers. Siri suggestions will be generated as you use the app (see [usages](#what-kind-of-things-can-i-do-via-siri)). For instance, if you set the bed temperature to 60 then a Siri suggestion for that action will be created. As explained above, you will need to go to the *Settings app* to record the phrase to use for each action.
-
-Another trick is to go to each printer, make a change (add a space and then remove it) and save the printer. This will generate cool down and Pause/Resume/Cancel/Restart Siri suggestions. The rest will be created as you use the app as mentioned before.
+Siri suggestions will not be present by default for existing printers. The fastest way to get Siri suggestions is to go to Printers and for each printer make a change (add a space and then remove it) and save the printer. This will generate _cool down bed and extruder_, _Pause/Resume/Cancel/Restart job_ and _Get remaining print time_ suggestions. The other suggestions will be created as you use the app as mentioned before. For instance, if you set the bed temperature to 60 then a Siri suggestion for that action will be created. As explained above, you will need to go to the *Settings app* to record the phrase to use for each action.
 
 ### Siri action does not work anymore after changing Printer configuration
 
