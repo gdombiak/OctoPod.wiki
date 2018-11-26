@@ -17,14 +17,14 @@ If you have multiple printers, then I would recommend adding printer name to you
 
 If you installed OctoPod for the first time (release 2.1 or newer) then as you add new printers to OctoPod, new Siri suggestions get automatically created. As explained above, you will need to go to the *Settings app* to record the phrase to use for each action.
 
-Note that suggesting for setting bed and extruders temperatures are not created automatically. This is because OctoPod does not know the temperatures that you usually use. Once you set the temperature from the app from the Panel window then a Siri suggestion will be created.
+Note that suggestions for setting bed and extruders temperatures are not created automatically. This is because OctoPod does not know the temperatures that you usually use. Once you set the temperature from the app from the Panel window then a Siri suggestion will be created for you.
 
 ### App installed was older than 2.1 and I just updated, how do I use this?
 
-Siri suggestions will not be present by default for existing printers. The fastest way to get Siri suggestions is to go to Printers and for each printer make a change (add a space and then remove it) and save the printer. This will generate _cool down bed and extruder_, _Pause/Resume/Cancel/Restart job_ and _Get remaining print time_ suggestions. The other suggestions will be created as you use the app as mentioned before. For instance, if you set the bed temperature to 60 then a Siri suggestion for that action will be created. As explained above, you will need to go to the *Settings app* to record the phrase to use for each action.
+Siri suggestions will not be present by default for existing printers. The easiest way to get Siri suggestions is to go to Printers and for each printer make a change (add a space and then remove it) and save the printer. This will generate _cool down bed and extruder_, _Pause/Resume/Cancel/Restart job_ and _Get remaining print time_ suggestions. The other suggestions will be created as you use the app as mentioned above. For instance, if you set the bed temperature to 60 then a Siri suggestion for that action will be created. As mentioned above, you will need to go to the *Settings app* to record the phrase to use for each action.
 
 ### Siri action does not work anymore after changing Printer configuration
 
-If you changed the hostname, API Key, username or password then you will need to go to the *Settings app*, where you recorded the phrase for the shortcut, and delete all shortcuts for the modified printer. Just like you did the very fist time, you will need to look for existing Siri suggestions to find the ones from OctoPod and record a phrase for each action that you deleted. 
+If you changed the hostname, API Key, username or password then you will need to open the *Settings app*, where you recorded the phrase for the shortcut, and delete all shortcuts for the modified printer. Just like you did the very fist time, you will need to look for existing Siri suggestions in the *Settings app* to find the ones from OctoPod and record a phrase for each action that you just deleted. 
 
 The reason for all this trouble is that the printer information is stored in the shortcut so once you modified the printer information then that information became stale. 
