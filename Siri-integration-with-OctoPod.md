@@ -20,7 +20,7 @@ Note that suggesting for setting bed and extruders temperatures are not created 
 
 ### I had the app installed and just updated to 2.1 or newer, how do I use this?
 
-Siri suggestions will not be present by default for existing printers. Siri suggestions will be generated as you use the app (see [usages](#what-kind-of-things-can-I-do-via-siri?)). For instance, if you set the bed temperature to 60 then a Siri suggestion for that action will be created. As explained above, you will need to go to the *Settings app* to record the phrase to use for each action.
+Siri suggestions will not be present by default for existing printers. Siri suggestions will be generated as you use the app (see [usages](#what-kind-of-things-can-i-do-via-siri)). For instance, if you set the bed temperature to 60 then a Siri suggestion for that action will be created. As explained above, you will need to go to the *Settings app* to record the phrase to use for each action.
 
 ### Siri action does not work anymore after changing Printer configuration
 
