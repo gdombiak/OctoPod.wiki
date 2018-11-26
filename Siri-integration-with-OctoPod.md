@@ -9,7 +9,7 @@
 
 ### How does it work?
 
-Siri is very powerful but not yet as mature as Alexa so bear with me. OctoPod will generate Siri suggestions for the things listed above. You will have open the *Settings app*, go to *Siri & Search* where you will find suggested Shortcuts made by OctoPod. Find the ones coming from OctoPod and for each one you will have to click on the shortcut to **record your phrase**. You will then be able to say things like "Hey Siri, cool down bed" or whatever you decided to use as your phrase. At any moment you can go back and change the phrase that better fits your needs.
+Siri is very powerful but not yet as mature as Alexa so bear with me. OctoPod will generate Siri suggestions for the things listed above. You will have to open the *Settings app*, go to *Siri & Search* where you will find suggested Shortcuts made by OctoPod. Find the ones coming from OctoPod and for each one you will have to click on the shortcut to **record your phrase**. You will then be able to say things like "Hey Siri, cool down bed" or whatever you decided to use as your phrase. At any moment you can go back and change the phrase that better fits your needs.
 
 If you have multiple printers, then I would recommend adding printer name to your phrase.
 
