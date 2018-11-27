@@ -25,7 +25,7 @@ Note that suggestions for setting bed and extruders temperatures are not created
 
 ### App installed was older than 2.1 and I just updated, how do I use this?
 
-Siri suggestions will not be present by default for existing printers. The easiest way to get Siri suggestions is to go to Printers and for each printer make a change (add a space and then remove it) and save the printer. This will generate _cool down bed and extruder_, _Pause/Resume/Cancel/Restart job_ and _Get remaining print time_ suggestions. The other suggestions will be created as you use the app as mentioned above. For instance, if you set the bed temperature to 60 then a Siri suggestion for that action will be created. As mentioned above, you will need to go to the *Settings app* to record the phrase to use for each action.
+Siri suggestions like _cool down bed and extruder_, _Pause/Resume/Cancel/Restart job_ and _Get remaining print time_ suggestions will automatically be generated for each printer. The other suggestions will be created as you use the app. For instance, if you set the bed temperature to 60 then a Siri suggestion for that action will be created. As mentioned above, you will need to go to the *Settings app* to record the phrase to use for each action.
 
 ### Siri action does not work anymore after changing Printer configuration
 
