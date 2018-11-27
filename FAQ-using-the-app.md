@@ -24,3 +24,6 @@ You need to install [PSU Control plugin](https://plugins.octoprint.org/plugins/p
 
 For plugs to appear in the app, make sure to complete the IP and the label in the TPLink Smartplug plugin.
 
+## How do I use Siri to control the printer?
+
+See [Siri integtation](https://github.com/gdombiak/OctoPod/wiki/Siri-integration-with-OctoPod) to learn how to use Siri to control OctoPrint and your printer.
