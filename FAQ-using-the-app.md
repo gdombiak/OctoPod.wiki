@@ -1,5 +1,9 @@
 We will try to answer common questions and issues here in this FAQ.
 
+## Problems adding new printers
+
+Read [this guide](https://github.com/gdombiak/OctoPod/wiki/How-to-add-new-printers-to-OctoPod%3F)
+
 ## How do I cancel, resume, restart or pause a print job?
 
 When a job is running, go to the _Panel_ window and click on the blue icon with the 'i' next to the progress bar. A new window will appear with buttons that you can use to cancel, resume, restart or pause the running print job.
