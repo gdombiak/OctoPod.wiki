@@ -14,7 +14,7 @@ If you are using a reverse proxy or some other software that will prompt for aut
 
 ## Can I access OctoPrint from outside of my home network?
 
-Read the Advanced Access of [OctoPrint's guide](https://octoprint.org/blog/2018/09/03/safe-remote-access/). To learn how to setup VPN access read [our guide](https://github.com/gdombiak/OctoPod/wiki/Using-OpenVPN-for-Remote-Access).
+Read the Advanced Access section of [OctoPrint's guide](https://octoprint.org/blog/2018/09/03/safe-remote-access/). To learn how to setup VPN access read [our guide](https://github.com/gdombiak/OctoPod/wiki/Using-OpenVPN-for-Remote-Access).
 
 ## Panel window does not show Print Time or Print Time Left
 
