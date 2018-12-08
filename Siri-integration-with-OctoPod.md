@@ -27,8 +27,6 @@ Note that suggestions for setting bed and extruders temperatures are not created
 
 Siri suggestions like _cool down bed and extruder_, _Pause/Resume/Cancel/Restart job_ and _Get remaining print time_ suggestions will automatically be generated for each printer. The other suggestions will be created as you use the app. For instance, if you set the bed temperature to 60 then a Siri suggestion for that action will be created. As mentioned above, you will need to go to the *Settings app* to record the phrase to use for each action.
 
-### Siri action does not work anymore after changing Printer configuration
+### Siri is not working on Apple Watch
 
-If you changed the hostname, API Key, username or password then you will need to open the *Settings app*, where you recorded the phrase for the shortcut, and delete all shortcuts for the modified printer. Just like you did the very fist time, you will need to look for existing Siri suggestions in the *Settings app* to find the ones from OctoPod and record a phrase for each action that you just deleted. 
-
-The reason for all this trouble is that the printer information is stored in the shortcut so once you modified the printer information then that information became stale. 
+This feature is not implemented yet. More research on how to make this work is needed. Help is welcome. :)
