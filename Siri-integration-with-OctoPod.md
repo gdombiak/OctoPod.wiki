@@ -21,7 +21,7 @@ This feature relies on iOS 12 or newer. If you have an older iOS version then yo
 
 If you installed OctoPod for the first time (release 2.1 or newer) then as you add new printers to OctoPod, new Siri suggestions get automatically created. As explained above, you will need to go to the *Settings app* to record the phrase to use for each action.
 
-Note that suggestions for setting bed and extruders temperatures are not created automatically. This is because OctoPod does not know the temperatures that you usually use. Once you set the temperature from the app from the Panel window then a Siri suggestion will be created for you.
+Note that suggestions for setting bed and extruders temperatures are not created automatically when adding a new printer. This is because OctoPod does not know the temperatures that you usually use. Once you set the temperature from the app from the Panel window then a Siri suggestion will be created for you.
 
 ### App installed was older than 2.1 and I just updated, how do I use this?
 
