@@ -13,7 +13,7 @@ Siri is very powerful but not yet as mature as Alexa so bear with me. OctoPod wi
 
 If you have multiple printers, then I would recommend adding printer name to your phrase.
 
-### Does it work in iOS version?
+### Does it work in any iOS version?
 
 This feature relies on iOS 12 or newer. If you have an older iOS version then you will need to update your iOS if you want to make use of this feature.
 
