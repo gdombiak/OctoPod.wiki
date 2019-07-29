@@ -22,12 +22,23 @@ Install the [MultiCam plugin](https://plugins.octoprint.org/plugins/multicam/) i
 
 It is not recommended to connect more than 1 camera to the RPi that runs OctoPrint since that may affect OctoPrint's operation and your print. Instead plug your other cameras to other RPis or other computers (or just use an IP camera). I like using [motionEyeOS](https://github.com/ccrisan/motioneyeos/wiki).
 
+## How do I use Siri to control the printer?
+
+See [Siri integtation](https://github.com/gdombiak/OctoPod/wiki/Siri-integration-with-OctoPod) to learn how to use Siri to control OctoPrint and your printer.
+
+## How can I get immediate notifications when print is finished or other important events?
+
+Besides the iOS OctoPod app, you have the Apple Watch app and also an [OctoPrint plugin](https://plugins.octoprint.org/plugins/octopod/). When you install the [OctoPrint plugin](https://plugins.octoprint.org/plugins/octopod/) you will receive notifications to your iPhone/iPad/Apple Watch when your print is finished including a camera snapshot. These are other important events you can receive:
+1. Bed warmed up to target temperature for a period of time. This helps get best first layers!
+1. Bed cooled down to desired temperature. Perfect to know when to remove prints from your bed!
+1. Printer paused for user. Ideal when you run out of filament or want to do multi color print in manual mode.
+1. MMU requires user assistance (requires Prusa firmware)
+1. Important firmware errors like _Runaway temp_, _min temp error_, _max temp error_, _probing failed_, etc.
+
+If [OctoPrint plugin](https://plugins.octoprint.org/plugins/octopod/) is not installed then OctoPod relies on background refresh to send notifications which may have a few minutes or even hours of delay. Of course it requires to have background refresh enabled in your iOS device. 
+
 ## How do I use PSU Control or TPLink Smartplug features?
 
 You need to install [PSU Control plugin](https://plugins.octoprint.org/plugins/psucontrol/) or [TPLink Smartplug plugin](https://plugins.octoprint.org/plugins/tplinksmartplug/) to enable these features. Configure things in OctoPrint's admin console. OctoPod will automatically detect that the plugin is installed and read its configuration. Go to the main Panel in the app and swipe the bottom panel. You should see new panels appearing as you install these plugins. You can then turn things on and off from the app. 
 
 For plugs to appear in the app, make sure to complete the IP and the label in the TPLink Smartplug plugin.
-
-## How do I use Siri to control the printer?
-
-See [Siri integtation](https://github.com/gdombiak/OctoPod/wiki/Siri-integration-with-OctoPod) to learn how to use Siri to control OctoPrint and your printer.
