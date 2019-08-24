@@ -8,9 +8,9 @@ Read [this guide](https://github.com/gdombiak/OctoPod/wiki/How-to-add-new-printe
 
 When a job is running, go to the _Panel_ window and click on the blue icon with the 'i' next to the progress bar. A new window will appear with buttons that you can use to cancel, resume, restart or pause the running print job.
 
-## How do I set the temperature of the extruder or the bed?
+## How do I set temperature of extruders, bed or heated chamber?
 
-Go to the _Panel_ window and under _Printer Status_ you will see blue icons with an 'i'. Click on this icon to set the desired temperature.
+Go to the _Panel_ window and under _Printer Status_ you will see blue icons with an 'i'. Click on this icon to set desired temperatures.
 
 ## How do I flip OctoPrint's cameras?
 
@@ -24,7 +24,7 @@ It is not recommended to connect more than 1 camera to the RPi that runs OctoPri
 
 ## How do I use Siri to control my printer or [Palette 2](https://www.mosaicmfg.com/products/palette-2)?
 
-See [Siri integtation](https://github.com/gdombiak/OctoPod/wiki/Siri-integration-with-OctoPod) to learn how to use Siri to control OctoPrint and your printer.
+See [Siri integration](https://github.com/gdombiak/OctoPod/wiki/Siri-integration-with-OctoPod) to learn how to use Siri to control OctoPrint and your printer.
 
 ## How can I get immediate notifications when print is finished or other important events?
 
