@@ -4,7 +4,7 @@
 
 * Warm up/Cool down multiple printers' bed
 * Warm up/Cool down multiple printers' extruders
-* Warm up/Cool down multiple printers' heather chamber
+* Warm up/Cool down multiple printers' heater chamber
 * Pause/Resume/Cancel/Restart running print job
 * Get remaining print time
 * Control your [Palette 2](https://www.mosaicmfg.com/products/palette-2)
