@@ -12,7 +12,7 @@ Most of the times this is a straight forward operation but sometimes we might ru
 
 If you are using a reverse proxy or some other software that will prompt for authentication (not the authentication requested by OctoPrint) then you will need to complete the HTTP Authentication section
 
-## Assisted step
+## Assisted setup
 
 OctoPod 2.7 or later is able to scan for existing OctoPrint instances in your local network. 
 
