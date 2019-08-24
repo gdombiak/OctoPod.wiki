@@ -22,7 +22,7 @@ Install the [MultiCam plugin](https://plugins.octoprint.org/plugins/multicam/) i
 
 It is not recommended to connect more than 1 camera to the RPi that runs OctoPrint since that may affect OctoPrint's operation and your print. Instead plug your other cameras to other RPis or other computers (or just use an IP camera). I like using [motionEyeOS](https://github.com/ccrisan/motioneyeos/wiki).
 
-## How do I use Siri to control the printer?
+## How do I use Siri to control my printer or [Palette 2](https://www.mosaicmfg.com/products/palette-2)?
 
 See [Siri integtation](https://github.com/gdombiak/OctoPod/wiki/Siri-integration-with-OctoPod) to learn how to use Siri to control OctoPrint and your printer.
 
@@ -36,6 +36,10 @@ Besides the iOS OctoPod app, you have the Apple Watch app and also an [OctoPrint
 1. Important firmware errors like _Runaway temp_, _min temp error_, _max temp error_, _probing failed_, etc.
 
 If [OctoPrint plugin](https://plugins.octoprint.org/plugins/octopod/) is not installed then OctoPod relies on background refresh to send notifications which may have a few minutes or even hours of delay. Of course it requires to have background refresh enabled in your iOS device. 
+
+## Is it possible to monitor my prints while not at home?
+
+Yes, it is possible though the setup is more involved. See [Using OpenVPN for Remote Access](https://github.com/gdombiak/OctoPod/wiki/Using-OpenVPN-for-Remote-Access) for more information.
 
 ## How do I use PSU Control or TPLink Smartplug features?
 
