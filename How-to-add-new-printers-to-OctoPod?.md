@@ -28,6 +28,10 @@ Detected OctoPrint instance will work while in your local network since it's usi
 
 Read the Advanced Access section of [OctoPrint's guide](https://octoprint.org/blog/2018/09/03/safe-remote-access/). To learn how to setup VPN access read [our guide](https://github.com/gdombiak/OctoPod/wiki/Using-OpenVPN-for-Remote-Access).
 
+## How can I add my [Canvas Hub](https://www.mosaicmfg.com/blogs/news/introducing-canvas-hub) as a printer?
+
+OctoPod 2.7 or later is able to scan for existing OctoPrint instances in your local network. Use the scan feature to find your [Canvas Hub](https://www.mosaicmfg.com/blogs/news/introducing-canvas-hub). You will need to open a browser on the URL that was found so you can copy the API key.
+
 ## Panel window does not show Print Time or Print Time Left
 
 This means that the websocket connection to OctoPrint is failing. After some time, you will see a "Not Refreshing" message at the bottom of the Panel window. You can click on the "Not Refreshing" message to learn more about the cause of this problem.
