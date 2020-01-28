@@ -4,13 +4,9 @@ We will try to answer common questions and issues here in this FAQ.
 
 Read [this guide](https://github.com/gdombiak/OctoPod/wiki/How-to-add-new-printers-to-OctoPod%3F)
 
-## How do I cancel, resume, restart or pause a print job?
-
-When a job is running, go to the _Panel_ window and click on the blue icon with the 'i' next to the progress bar. A new window will appear with buttons that you can use to cancel, resume, restart or pause the running print job.
-
 ## How do I set temperature of extruders, bed or heated chamber?
 
-Go to the _Panel_ window and under _Printer Status_ you will see blue icons with an 'i'. Click on this icon to set desired temperatures.
+Go to the _Panel_ window and under _Printer Status_ you will see a pencil icon. Click on this icon to set desired temperatures.
 
 ## How do I flip OctoPrint's cameras?
 
