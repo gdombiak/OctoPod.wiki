@@ -6,7 +6,11 @@ Read [this guide](https://github.com/gdombiak/OctoPod/wiki/How-to-add-new-printe
 
 ## How do I set temperature of extruders, bed or heated chamber?
 
-Go to the _Panel_ window and under _Printer Status_ you will see a pencil icon. Click on this icon to set desired temperatures.
+OctoPod reads OctoPrint's configuration to discover your preferred temperatures. To set temperatures, go to the _Panel_ window and under _Printer Status_ you will see a pencil icon. Click on this icon to set desired temperatures.
+
+## How do I see current layer and get notifications when reached certain layers?
+
+OctoPod supports a big number of OctoPrint plugins. Install [DisplayLayerProgress plugin](https://plugins.octoprint.org/plugins/DisplayLayerProgress/) to see current height and layer. Install [OctoPod plugin](https://plugins.octoprint.org/plugins/octopod/) to be able to specify layers of the current running print job that you want to be alerted to your iPhone/iPad/Apple Watch.
 
 ## How do I flip OctoPrint's cameras?
 
@@ -24,12 +28,16 @@ See [Siri integration](https://github.com/gdombiak/OctoPod/wiki/Siri-integration
 
 ## How can I get immediate notifications when print is finished or other important events?
 
-Besides the iOS OctoPod app, you have the Apple Watch app and also an [OctoPrint plugin](https://plugins.octoprint.org/plugins/octopod/). When you install the [OctoPrint plugin](https://plugins.octoprint.org/plugins/octopod/) you will receive notifications to your iPhone/iPad/Apple Watch when your print is finished including a camera snapshot. These are other important events you can receive:
-1. Bed warmed up to target temperature for a period of time. This helps get best first layers!
-1. Bed cooled down to desired temperature. Perfect to know when to remove prints from your bed!
-1. Printer paused for user. Ideal when you run out of filament or want to do multi color print in manual mode.
-1. MMU requires user assistance (requires Prusa firmware)
-1. Important firmware errors like _Runaway temp_, _min temp error_, _max temp error_, _probing failed_, etc.
+Besides the iOS OctoPod app, you have the Apple Watch app and also an [OctoPod plugin for OctoPrint](https://plugins.octoprint.org/plugins/octopod/). When you install the [OctoPod plugin for OctoPrint](https://plugins.octoprint.org/plugins/octopod/) you will receive notifications to your iPhone/iPad/Apple Watch when your print is finished including a camera snapshot. These are other important events you can receive:
+1. Print finished (includes camera snapshot) or at specific progress percentages
+1. Print reached specified layers (requires [DisplayLayerProgress plugin](https://plugins.octoprint.org/plugins/DisplayLayerProgress/))
+1. Bed warmed up to target temp for a period of time. Helps get smooth first layers
+1. Bed cooled down below specified threshold. Ideal to easily remove prints from bed
+1. Extruder cooled down below specified threshold. Ideal to know when to turn printer off
+1. Printer paused for user. This may happen when running out of filament or when doing manual multi color printing (M600)
+1. [Palette 2 / Pro](https://www.mosaicmfg.com/products/palette-2) encountered a problem while printing
+1. [MMU](https://shop.prusa3d.com/en/upgrades/183-original-prusa-i3-mk25smk3s-multi-material-2s-upgrade-kit-mmu2s.html#) requires user assistance (requires Prusa firmware)
+1. Firmware errors. Get security alerts like thermal runaway, probing failed, min temp error, max temp error, etc.
 
 If [OctoPrint plugin](https://plugins.octoprint.org/plugins/octopod/) is not installed then OctoPod relies on background refresh to send notifications which may have a few minutes or even hours of delay. Of course it requires to have background refresh enabled in your iOS device. 
 
