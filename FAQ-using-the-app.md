@@ -12,7 +12,7 @@ OctoPod reads OctoPrint's configuration to discover your preferred temperatures.
 
 OctoPod supports a big number of OctoPrint plugins. Install [DisplayLayerProgress plugin](https://plugins.octoprint.org/plugins/DisplayLayerProgress/) to see current height and layer. Install [OctoPod plugin](https://plugins.octoprint.org/plugins/octopod/) to be able to specify layers of the current running print job that you want to be alerted to your iPhone/iPad/Apple Watch.
 
-## Can I monitor and control more than one printer at a time?
+## How do I use my Apple TV to monitor and control my printers?
 
 OctoPod has support for multiple printers and multiple cameras. iOS app and Apple Watch app lets you monitor and control one printer at a time. There is now a new Apple TV version of OctoPod where you can see multiple printers at a time and control them. Once you installed the iOS app and configured its printers, go to your Apple TV to install the app (if not already installed). List of printers will automatically appear. Make sure that both your iOS device and Apple TV share the same iCloud account. This is how printers information is automatically synchronized between devices.
 
