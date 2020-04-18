@@ -55,6 +55,10 @@ You need to install [PSU Control plugin](https://plugins.octoprint.org/plugins/p
 
 For plugs to appear in the app, make sure to complete the IP and the label in the TPLink Smartplug plugin.
 
+## Which OctoPrint plugins are supported?
+
+Go to [Supported Plugins](https://github.com/gdombiak/OctoPod/wiki/Supported-Plugins) to see the growing list of plugins that can make your experience even better.
+
 ## Navigation bar hidden pearls
 
 Tap on the navigation bar to open dashboard of printers. Swipe down on navigation bar to force checking for plugin or OctoPrint updates. Swipe left or right to switch between printers.
