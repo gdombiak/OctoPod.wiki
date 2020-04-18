@@ -54,3 +54,7 @@ Yes, it is possible though the setup is more involved. See [Using OpenVPN for Re
 You need to install [PSU Control plugin](https://plugins.octoprint.org/plugins/psucontrol/) or [TPLink Smartplug plugin](https://plugins.octoprint.org/plugins/tplinksmartplug/) to enable these features. Configure things in OctoPrint's admin console. OctoPod will automatically detect that the plugin is installed and read its configuration. Go to the main Panel in the app and swipe the bottom panel. You should see new panels appearing as you install these plugins. You can then turn things on and off from the app. 
 
 For plugs to appear in the app, make sure to complete the IP and the label in the TPLink Smartplug plugin.
+
+## Navigation bar hidden pearls
+
+Tap on the navigation bar to open dashboard of printers. Swipe down on navigation bar to force checking for plugin or OctoPrint updates. Swipe left or right to switch between printers.
