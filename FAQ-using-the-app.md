@@ -10,7 +10,7 @@ OctoPod reads OctoPrint's configuration to discover your preferred temperatures.
 
 ## How do I see current layer and get notifications when reached certain layers?
 
-OctoPod supports a big number of OctoPrint plugins. Install [DisplayLayerProgress plugin](https://plugins.octoprint.org/plugins/DisplayLayerProgress/) to see current height and layer. Install [OctoPod plugin](https://plugins.octoprint.org/plugins/octopod/) to be able to specify layers of the current running print job that you want to be alerted to your iPhone/iPad/Apple Watch.
+OctoPod [supports a big number of OctoPrint plugins](https://github.com/gdombiak/OctoPod/wiki/Supported-Plugins). Install [DisplayLayerProgress plugin](https://plugins.octoprint.org/plugins/DisplayLayerProgress/) to see current height and layer. Install [OctoPod plugin](https://plugins.octoprint.org/plugins/octopod/) to be able to specify layers of the current running print job that you want to be alerted to your iPhone/iPad/Apple Watch.
 
 ## How do I use my Apple TV to monitor and control my printers?
 
