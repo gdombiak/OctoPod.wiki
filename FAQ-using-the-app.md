@@ -8,6 +8,10 @@ Read [this guide](https://github.com/gdombiak/OctoPod/wiki/How-to-add-new-printe
 
 OctoPod reads OctoPrint's configuration to discover your preferred temperatures. To set temperatures, go to the _Panel_ window and under _Printer Status_ you will see a pencil icon. Click on this icon to set desired temperatures.
 
+## How do I see historic temperatures chart, custom control and system commands?
+
+On the main Panel window you can swipe to the right or left at the bottom to access more functionalities. Temp charts, Palette 2 control, PSU control, TPLink/Wemos/Tasmota/etc plugs, Enclosure plugin outles, custom controls and system commands are just a few examples.
+
 ## How do I see current layer and get notifications when reached certain layers?
 
 OctoPod [supports a big number of OctoPrint plugins](https://github.com/gdombiak/OctoPod/wiki/Supported-Plugins). Install [DisplayLayerProgress plugin](https://plugins.octoprint.org/plugins/DisplayLayerProgress/) to see current height and layer. Install [OctoPod plugin](https://plugins.octoprint.org/plugins/octopod/) to be able to specify layers of the current running print job that you want to be alerted to your iPhone/iPad/Apple Watch.
