@@ -7,6 +7,8 @@ A growing number of OctoPrint plugins are supported by OctoPod for user convenie
 | Printing | [Palette 2](https://support.mosaicmfg.com/hc/en-us/articles/360012423734-Setup-Guide-DIY-CANVAS-Hub-OctoPi-CANVAS-and-P2-Plugins-) | Control your palette from OctoPod or via Siri commands |
 | Printing | [DisplayLayerProgress](https://plugins.octoprint.org/plugins/DisplayLayerProgress/) | Configure plugin in OctoPrint and monitor layer and hight information from your Apple TV or iOS app. Combine with [OctoPod plugin](https://plugins.octoprint.org/plugins/octopod/) to receive notifications when print reaches specified layers |
 | Notifications | [OctoPod](https://plugins.octoprint.org/plugins/octopod/) | Get push notifications as print progresses or is done, when bed or extruder cooled down or warmed up, events for Palette 2 and MMU notifications, security alerts for thermal runaway or other critical events and many more |
+| File Thumbnails | [PrusaSlicer Thumbnails](https://plugins.octoprint.org/plugins/prusaslicerthumbnails/) | Coming soon in OctoPod 3.4 |
+| File Thumbnails | [Ultimaker Format Package](https://plugins.octoprint.org/plugins/UltimakerFormatPackage/) | Coming soon in OctoPod 3.4 |
 | Electricity | [PSU Control](https://plugins.octoprint.org/plugins/psucontrol) | Configure plugin in OctoPrint and use it from OctoPod |
 | Electricity | [TP-Link Smartplug](https://plugins.octoprint.org/plugins/tplinksmartplug) | Configure plugs in OctoPrint and use it from OctoPod. Only plugs with an IP and label will appear in OctoPod |
 | Electricity | [Tasmota](https://plugins.octoprint.org/plugins/tasmota) | Configure plugs in OctoPrint and use it from OctoPod. Only plugs with an IP and label will appear in OctoPod |
