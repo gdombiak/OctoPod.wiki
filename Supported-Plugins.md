@@ -6,6 +6,7 @@ A growing number of OctoPrint plugins are supported by OctoPod for user convenie
 | Printing | [Cancelobject](https://plugins.octoprint.org/plugins/cancelobject) | Configure your slicer as required by plugin and you can cancel any printing object from OctoPod |
 | Printing | [Palette 2](https://support.mosaicmfg.com/hc/en-us/articles/360012423734-Setup-Guide-DIY-CANVAS-Hub-OctoPi-CANVAS-and-P2-Plugins-) | Control your palette from OctoPod or via Siri commands. Use Apple Watch complications to track progress and statistics |
 | Printing | [DisplayLayerProgress](https://plugins.octoprint.org/plugins/DisplayLayerProgress/) | Configure plugin in OctoPrint and monitor layer and height information from your Apple TV or iOS app. Combine with [OctoPod plugin](https://plugins.octoprint.org/plugins/octopod/) to receive notifications when print reaches specified layers |
+| Printing | [FilamentManager](https://plugins.octoprint.org/plugins/filamentmanager/) | Manage and monitor your spools |
 | Notifications | [OctoPod](https://plugins.octoprint.org/plugins/octopod/) | Get push notifications as print progresses or is done, when bed or extruder cooled down or warmed up, events for Palette 2 and MMU notifications, security alerts for thermal runaway or other critical events and many more |
 | File Thumbnails | [PrusaSlicer Thumbnails](https://plugins.octoprint.org/plugins/prusaslicerthumbnails/) | Coming soon in OctoPod 3.4 |
 | File Thumbnails | [Ultimaker Format Package](https://plugins.octoprint.org/plugins/UltimakerFormatPackage/) | Coming soon in OctoPod 3.4 |
