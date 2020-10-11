@@ -19,6 +19,10 @@ If you are using an older iOS version then you will have to open the *Settings a
 
 If you have multiple printers, then I would recommend adding printer name to your phrase.
 
+### There are no suggestions in Shortcut app?
+
+If for some reason you see no suggestions coming from OctoPod app then open OctoPod app and go to Settings -> Siri. Click on _Regenerate default shortcuts_. Suggestions will now appear in Shortcuts app. Remember that some suggestions will be added as you use the app.
+
 ### Does it work in any iOS version?
 
 This feature relies on iOS 12 or newer. If you have an older iOS version then you will need to update your iOS if you want to make use of this feature.
