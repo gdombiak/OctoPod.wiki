@@ -4,6 +4,9 @@ We will try to answer common questions and issues here in this FAQ.
 
 Read [this guide](https://github.com/gdombiak/OctoPod/wiki/How-to-add-new-printers-to-OctoPod%3F)
 
+## What happens when I tap on _Connect_ or _Disconnect_ buttons?
+Pressing on these buttons will cause OctoPrint to connect to the printer or disconnect from the printer. If you are printing from OctoPrint then disconnecting will terminate your print. If you connect mid print and you are using an 8 bit board then the print will also be aborted since connecting will reboot the 8bit board of your printer. In OctoPod you can go to Settings -> Prompt to enable/disable confirmation dialogs when you press these buttons
+
 ## How do I set temperature of extruders, bed or heated chamber?
 
 OctoPod reads OctoPrint's configuration to discover your preferred temperatures. To set temperatures, go to the _Panel_ window and under _Printer Status_ you will see a pencil icon. Click on this icon to set desired temperatures.
