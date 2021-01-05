@@ -11,6 +11,10 @@ Pressing on these buttons will cause OctoPrint to connect to the printer or disc
 
 OctoPod reads OctoPrint's configuration to discover your preferred temperatures. To set temperatures, go to the _Panel_ window and under _Printer Status_ you will see a pencil icon. Click on this icon to set desired temperatures.
 
+## Can I change default temperature for extruders and bed?
+
+Yes. You need to go to OctoPrint Settings -> Temperatures and change presets. OctoPod will use render these temperatures in the dialog to set temperature of extruders or the bed.
+
 ## How do I see historic temperatures chart, custom control and system commands?
 
 On the main Panel window you can swipe to the right or left at the bottom to access more functionalities. Temp charts, Palette 2 control, PSU control, TPLink/Wemos/Tasmota/etc plugs, Enclosure plugin outles, custom controls and system commands are just a few examples.
