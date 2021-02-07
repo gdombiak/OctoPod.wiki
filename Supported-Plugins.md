@@ -17,3 +17,4 @@ A growing number of OctoPrint plugins are supported by OctoPod for user convenie
 | Electricity | [Domoticz](https://plugins.octoprint.org/plugins/domoticz) | Configure plugs in OctoPrint and use it from OctoPod. Only plugs with an IP and label will appear in OctoPod |
 | Control | [Enclosure](https://plugins.octoprint.org/plugins/enclosure/) | Configure plugin in OctoPrint. Monitor temperatures and humidity from OctoPod. You can also control GPIO and PWM outputs  |
 | Control | [Custom Control Editor](https://plugins.octoprint.org/plugins/customControl) | In OctoPrint configure buttons to run gcode or scripts. OctoPod will render these buttons so you can execute them |
+| Calibration | [BLTouch](https://plugins.octoprint.org/plugins/BLTouch/) | Configure plugin in OctoPrint. OctoPod will control BLTouch/3D Touch using specified configuration |
