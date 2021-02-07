@@ -8,6 +8,8 @@
 * Warm up/Cool down multiple printers' bed
 * Warm up/Cool down multiple printers' extruders
 * Warm up/Cool down multiple printers' heater chamber
+* Turn on/off Enclosure plugin switches
+* Turn on/off PSU via PSU Control plugin
 
 ### How does it work?
 
