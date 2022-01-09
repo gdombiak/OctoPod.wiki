@@ -11,10 +11,11 @@ A growing number of OctoPrint plugins are supported by OctoPod for user convenie
 | File Thumbnails | [PrusaSlicer Thumbnails](https://plugins.octoprint.org/plugins/prusaslicerthumbnails/) | Configure your printer in PrusaSlicer to include thumbnails and see them from the app. (OctoPod 3.4 or newer) |
 | File Thumbnails | [Ultimaker Format Package](https://plugins.octoprint.org/plugins/UltimakerFormatPackage/) | Configure your printer in PrusaSlicer to include thumbnails and see them from the app. (OctoPod 3.4 or newer) |
 | Electricity | [PSU Control](https://plugins.octoprint.org/plugins/psucontrol) | Configure plugin in OctoPrint and use it from OctoPod |
-| Electricity | [TP-Link Smartplug](https://plugins.octoprint.org/plugins/tplinksmartplug) | Configure plugs in OctoPrint and use it from OctoPod. Only plugs with an IP and label will appear in OctoPod |
-| Electricity | [Tasmota](https://plugins.octoprint.org/plugins/tasmota) | Configure plugs in OctoPrint and use it from OctoPod. Only plugs with an IP and label will appear in OctoPod |
-| Electricity | [Wemo Switch](https://plugins.octoprint.org/plugins/wemoswitch/) | Configure plugs in OctoPrint and use it from OctoPod. Only plugs with an IP and label will appear in OctoPod |
-| Electricity | [Domoticz](https://plugins.octoprint.org/plugins/domoticz) | Configure plugs in OctoPrint and use it from OctoPod. Only plugs with an IP and label will appear in OctoPod |
+| Electricity | [TP-Link Smartplug](https://plugins.octoprint.org/plugins/tplinksmartplug) | Configure plugs in OctoPrint and control them from OctoPod. Only plugs with an IP and label will appear in OctoPod |
+| Electricity | [Tasmota](https://plugins.octoprint.org/plugins/tasmota) | Configure plugs in OctoPrint and control them from OctoPod. Only plugs with an IP and label will appear in OctoPod |
+| Electricity | [Wemo Switch](https://plugins.octoprint.org/plugins/wemoswitch/) | Configure plugs in OctoPrint and control them from OctoPod. Only plugs with an IP and label will appear in OctoPod |
+| Electricity | [Domoticz](https://plugins.octoprint.org/plugins/domoticz) | Configure plugs in OctoPrint and control them from OctoPod. Only plugs with an IP and label will appear in OctoPod |
+| Electricity | [OctoRelay](https://plugins.octoprint.org/plugins/octorelay/) | Configure relays in OctoPrint and control them from OctoPod |
 | Control | [Enclosure](https://plugins.octoprint.org/plugins/enclosure/) | Configure plugin in OctoPrint. Monitor temperatures and humidity from OctoPod. You can also control GPIO and PWM outputs  |
 | Control | [Custom Control Editor](https://plugins.octoprint.org/plugins/customControl) | In OctoPrint configure buttons to run gcode or scripts. OctoPod will render these buttons so you can execute them |
 | Calibration | [BLTouch](https://plugins.octoprint.org/plugins/BLTouch/) | Configure plugin in OctoPrint. OctoPod will control BLTouch/3D Touch using specified configuration |
