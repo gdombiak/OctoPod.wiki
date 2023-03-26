@@ -18,4 +18,5 @@ To receive updates you need to have the [OctoPod plugin](https://plugins.octopri
 
 All of the above sounds complicated, in my real world testing I see Live Activities being updated almost in real time without exceeding budgets. After all, 3d printing is a slow process. :)
 
-
+# Push Notifications
+If you want to receive alerts when print is complete, or when you run out of filament, or when printer is asking for change of color or when there is a potential fire hazard due to thermal runaway then install [OctoPod plugin](https://plugins.octoprint.org/plugins/octopod/). Plugin has also support for IFTTT and notifies for many other convenient events. As stated above, this plugin is also required for correctly updating Live Activities and have better experience with your Apple Watch complications
