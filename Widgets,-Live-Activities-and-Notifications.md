@@ -14,4 +14,8 @@ Complications also have a background refresh. If printing then they will refresh
 # Live Activities
 Starting on iOS 16, if you start a print from OctoPod app or if you open the OctoPod app while printing (even if you started the print from the web interface of OctoPrint), a Live Activity widget will appear in your Lock Screen. This feature is only available, as of today, on iPhone and only on the Pro versions. 
 
-To receive updates you need to have the [OctoPod plugin](https://plugins.octoprint.org/plugins/octopod/) installed. Apple also placed restrictions on frequency of updates for Live Activities but the overall experience is better than with widgets.
+To receive updates you need to have the [OctoPod plugin](https://plugins.octoprint.org/plugins/octopod/) installed. Apple also placed restrictions on frequency of updates for Live Activities but the overall experience is better than with widgets. Live Activities can run for up to 8 hours. After that they are ended. However, if you open the OctoPod app then a new Live Activity is created. [OctoPod plugin](https://plugins.octoprint.org/plugins/octopod/) will update Live Activities whenever the printer changes status or every time the progress increases by 1%. To not exceed the updated budget set by Apple, changes to printer status, progress at 20%, 40%, 60%, 80% and 100% are updated at high priority. Progress changes are sent at high priority after 7 minutes elapsed since the last high priority notification. High priority notifications, as long as they do not exceed the updates budget, will immediately update your Live Activities. Any other notification is sent at low priority which means that the iOS decides when to update the Live Activity.
+
+All of the above sounds complicated, in my real world testing I see Live Activities being updated almost in real time without exceeding budgets. After all, 3d printing is a slow process. :)
+
+
