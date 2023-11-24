@@ -1,5 +1,5 @@
 # Intro
-The options you had today to connect to OctoPrint from outside of your home were 2 until today:
+The options you had until today to connect to OctoPrint from outside of your home were 2:
 1. __Port Forward__: Open a port in your home router + port forward + reverse proxy + dynamic dns (or static one)
 2. __VPN__: Setup your own VPN ([see guide](https://github.com/gdombiak/OctoPod/wiki/Using-OpenVPN-for-Remote-Access))
 
