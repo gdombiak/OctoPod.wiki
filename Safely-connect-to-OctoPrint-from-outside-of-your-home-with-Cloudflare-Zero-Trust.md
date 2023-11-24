@@ -29,4 +29,4 @@ You are all done. Finish adding the new printer and give it a go.
 
 # Troubleshooting
 * I see a "Not refreshing" red error message in OctoPod. When I click on the (?) I see the error message "Invalid HTTP upgrade (301)". Fix: Go to OctoPod Settings -> Printers and edit the printer's hostname. Replace _HTTP_ with __HTTPS__ and save.
-* I see a "Not refreshing" red error message in OctoPod. When I click on the (?) I see the error message "Invalid HTTP upgrade (403)". Fix: Go to OctoPrint Settings -> API. Check _Allow [Cross Origin Resource Sharing (CORS)](https://en.wikipedia.org/wiki/Cross-origin_resource_sharing)_ and restart OctoPrint.
+* I see a "Not refreshing" red error message in OctoPod. When I click on the (?) I see the error message "Invalid HTTP upgrade (403)". Fix: Go to OctoPrint Settings -> API. Check _Allow [Cross Origin Resource Sharing (CORS)](https://en.wikipedia.org/wiki/Cross-origin_resource_sharing)_ and restart OctoPrint. After OctoPrint restarted you will need to close and open OctoPod (or switch between printers)
