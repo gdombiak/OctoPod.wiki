@@ -5,7 +5,7 @@ The options you had until today to connect to OctoPrint from outside of your hom
 3. __Obico__: The former "The Spaghetti Detective" acts as a tunnel to let you connect from outside your home
 4. __OctoEverywhere__: Also a tunnel that let's you connect from outside your home
 
-We can now add yet another option called "Cloudflare Zero Trust Tunneling". This option is as safe as using a VPN and it might be even easier to setup. Moreover, with a VPN your client has access to all your home network while with this option you can limit exactly who has access to what service/machine.
+We can now add yet another option called __Cloudflare Zero Trust Tunneling__. This option is as safe as using a VPN and it might be even easier to setup. Moreover, with a VPN your client has access to all your home network while with this option you can limit exactly who has access to what service/machine.
 
 # Prerequisites
 * OctoPod 3.28 or newer
