@@ -1,9 +1,11 @@
 # Intro
-The options you had until today to connect to OctoPrint from outside of your home were 2:
+The options you had until today to connect to OctoPrint from outside of your home were 4:
 1. __Port Forward__: Open a port in your home router + port forward + reverse proxy + dynamic dns (or static one)
 2. __VPN__: Setup your own VPN ([see guide](https://github.com/gdombiak/OctoPod/wiki/Using-OpenVPN-for-Remote-Access))
+3. __Obico__: The former "The Spaghetti Detective" acts as a tunnel to let you connect from outside your home
+4. __OctoEverywhere__: Also a tunnel that let's you connect from outside your home
 
-We can now add a third option called "Cloudflare Zero Trust Tunneling". This option is as safe as using a VPN and it might be even easier to setup. Moreover, with a VPN your client has access to all your home network while with this option you can limit exactly who has access to what service/machine.
+We can now add yet another option called "Cloudflare Zero Trust Tunneling". This option is as safe as using a VPN and it might be even easier to setup. Moreover, with a VPN your client has access to all your home network while with this option you can limit exactly who has access to what service/machine.
 
 # Prerequisites
 * OctoPod 3.28 or newer
