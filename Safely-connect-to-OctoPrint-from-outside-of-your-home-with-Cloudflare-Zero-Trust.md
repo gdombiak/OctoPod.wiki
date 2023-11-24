@@ -23,7 +23,7 @@ The last steps are done in OctoPod. You will need to add a new printer by follow
 2. __Make sure to use HTTPS__ in the printer hostname. The printer hostname has to match what you created in Cloudflare when you added a 
 Public hostname when you configured the tunnel. You will run into some issues if you use HTTP so _please use HTTPS_.
 3. You should be fine leaving _HTTP Authentication_ empty since no reverse proxy should be used in this setup
-4. Under _Additional Headers_ you will need to enter the secret sauce. Copy __CF-Access-Client-Id: your-value-from-step-2 , CF-Access-Client-Secret: your-value-from-step-2__ and of course replace _your-value-from-step-2_ with the corresponding values from step 2 from the previous section. As you can see client_id and client_secret are now passed as headers to make the magic work. Include both and separate by comma as the example above.
+4. Under _Additional Headers_ you will need to enter the secret sauce. Copy __CF-Access-Client-Id: your-value-from-step-2 , CF-Access-Client-Secret: your-value-from-step-2__ and of course replace _your-value-from-step-2_ with the corresponding values from step 2 from the previous section. As you can see client_id and client_secret are now passed as headers to make the magic work. Include both and separate by comma as shown in bold text.
 
 You are all done. Finish adding the new printer and give it a go.
 
