@@ -11,6 +11,7 @@ A growing number of OctoPrint plugins are supported by OctoPod for user convenie
 | Notifications | [OctoPod](https://plugins.octoprint.org/plugins/octopod/) | Get push notifications as print progresses or is done, when bed or extruder cooled down or warmed up, events for Palette 2 and MMU notifications, security alerts for thermal runaway or other critical events and many more |
 | File Thumbnails | [PrusaSlicer Thumbnails](https://plugins.octoprint.org/plugins/prusaslicerthumbnails/) | Configure your printer in PrusaSlicer to include thumbnails and see them from the app. (OctoPod 3.4 or newer) |
 | File Thumbnails | [Ultimaker Format Package](https://plugins.octoprint.org/plugins/UltimakerFormatPackage/) | Configure your printer in PrusaSlicer to include thumbnails and see them from the app. (OctoPod 3.4 or newer) |
+| Electricity | [OctoLight Home Assistant](https://plugins.octoprint.org/plugins/octolightHA) | Configure plugin in OctoPrint and use it from OctoPod when watching camera's feed (OctoPod 3.29 or newer)|
 | Electricity | [PSU Control](https://plugins.octoprint.org/plugins/psucontrol) | Configure plugin in OctoPrint and use it from OctoPod |
 | Electricity | [TP-Link Smartplug](https://plugins.octoprint.org/plugins/tplinksmartplug) | Configure plugs in OctoPrint and control them from OctoPod. Only plugs with an IP and label will appear in OctoPod |
 | Electricity | [Tasmota](https://plugins.octoprint.org/plugins/tasmota) | Configure plugs in OctoPrint and control them from OctoPod. Only plugs with an IP and label will appear in OctoPod |
